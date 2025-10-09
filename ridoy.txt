@@ -1,1 +1,32 @@
 Dog
+
+Species:
+
+Domestic Dog (Canis lupus familiaris)
+
+Average Height:
+
+Varies significantly by breed:
+
+Small breeds (e.g., Chihuahua): 5 to 8 inches (12.7 to 20.3 cm)
+
+Medium breeds (e.g., Beagle): 13 to 15 inches (33 to 38 cm)
+
+Large breeds (e.g., Labrador Retriever): 21.5 to 24.5 inches (54.6 to 62.2 cm)
+
+Giant breeds (e.g., Great Dane): 28 to 34 inches (71.1 to 86.4 cm)
+
+Average Weight:
+
+Varies by breed:
+
+Small breeds: 2 to 10 pounds (0.9 to 4.5 kg)
+
+Medium breeds: 20 to 60 pounds (9.1 to 27.2 kg)
+
+Large breeds: 60 to 100 pounds (27.2 to 45.4 kg)
+
+Giant breeds: 100 to 200 pounds (45.4 to 90.7 kg)
+
+Description:
+Dogs are domesticated mammals and are considered man's best friend due to their long history of companionship with humans. They come in various sizes, shapes, and temperaments, serving roles such as pets, working animals, and service animals. Dogs are known for their loyalty, intelligence, and ability to form strong bonds with humans.
